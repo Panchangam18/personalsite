@@ -5,7 +5,7 @@
   overscroll-behavior-y: none;
   background: var(--paper);
   color: var(--ink);
-  font: 400 1rem/1.45 "Belleza", system-ui, sans-serif;
+  font: 400 1rem/1.45 "Chap", system-ui, sans-serif;
 }
 
 body {
@@ -209,3 +209,10 @@ h1, h2, p, figure {
   line-height: 1.55;
   color: color-mix(in srgb, var(--ink) 88%, var(--paper));
 }
+
+/* Blog posts hang a small article icon in the gutter so their titles stay aligned with the rest. */
+.project--post h2 {
+  position: relative;
+}
+
+.post-icon { position: absolute; top: .05em; right: calc(100% + .45em); width: .9em; height: auto; }
